@@ -1,4 +1,4 @@
-# Incomplete Recovery of the Dental Plaque Microbiome Following Scaling and Root Planing: Integrated Shotgun Metagenomic Analysis
+# Dental Plaque Microbiome Recovery after Periodontal Therapy: an Integrated Shotgun Metagenomic Analysis
 
 This repository contains the bioinformatic harmonization, statistical analysis, and figure-generation code accompanying the manuscript:
 
