@@ -6,6 +6,15 @@ This repository contains the bioinformatic harmonization, statistical analysis, 
 > Qingguo Wang, Lincoln Liburd, Bing-Yan Wang, Siddharth Pratap, and Hua Xie
 
 ---
+## Code for Previous Publication (Microbiology Spectrum, 2024)
+
+The original analysis code accompanying our previously published study,
+[Oral microbiome associated with differential ratios of Porphyromonas gingivalis and Streptococcus cristatus](https://doi.org/10.1128/spectrum.03482-23)
+(Wang et al., *Microbiology Spectrum*, 2024, 12:e03482-23), has been relocated to the
+[Microbiol Spectr](./Microbiol%20Spectr) subdirectory.
+Readers interested in reproducing the analyses reported in that publication
+should refer to this subdirectory rather than the current integrated
+analysis pipeline.
 
 ## Project Overview
 
