@@ -126,4 +126,4 @@ Harmonized participant metadata, BioSample accessions, and complete statistical 
 
 ## License & Citation
 
-If you use this code or harmonized dataset in your research, please cite the accompanying manuscript and the original cohort studies. For questions, contact Qingguo Wang (`qiwang@mmc.edu`).
+If you use this code or harmonized dataset in your research, please cite the accompanying manuscript and the original cohort studies. The information about our manuscript will be posted here as soon as it is accepted for publication. For questions, contact Qingguo Wang (`qiwang@mmc.edu`).
