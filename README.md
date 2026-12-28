@@ -1,9 +1,9 @@
 # Dental Plaque Microbiome Recovery after Periodontal Therapy: an Integrated Shotgun Metagenomic Analysis
 
-This repository contains the bioinformatic harmonization, statistical analysis, and figure-generation code accompanying the manuscript:
+This repository contains the bioinformatic harmonization, statistical analysis, and figure-generation code accompanying an integrated shotgun metagenomic analysis.
 
-> **Incomplete recovery of the dental plaque microbiome following scaling and root planing: an integrated shotgun metagenomic analysis**  
-> Qingguo Wang, Lincoln Liburd, Bing-Yan Wang, Siddharth Pratap, and Hua Xie
+<!-- > **Incomplete recovery of the dental plaque microbiome following scaling and root planing: an integrated shotgun metagenomic analysis**  
+> Qingguo Wang, Lincoln Liburd, Bing-Yan Wang, Siddharth Pratap, and Hua Xie -->
 
 ---
 ## Code for Previous Publication (Microbiology Spectrum, 2024)
